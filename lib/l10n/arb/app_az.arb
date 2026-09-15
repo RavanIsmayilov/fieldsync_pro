@@ -1,0 +1,22 @@
+{
+  "@@locale": "az",
+  "appTitle": "FieldSync Pro",
+  "navDashboard": "İdarə paneli",
+  "navWorkOrders": "İş sifarişləri",
+  "navMap": "Xəritə",
+  "navSync": "Sinxronizasiya",
+  "navProfile": "Profil",
+  "loginTitle": "FieldSync Pro",
+  "loginSubtitle": "Oflayn dəstəkli servis idarəetmə tətbiqi",
+  "loginEmailLabel": "İş e-poçtu",
+  "loginPasswordLabel": "Şifrə",
+  "loginSignIn": "Daxil ol",
+  "loginDemoMode": "Demo rejimində davam et",
+  "commonCancel": "Ləğv et",
+  "commonRetry": "Yenidən cəhd et",
+  "commonSave": "Yadda saxla",
+  "commonClose": "Bağla",
+  "syncNow": "İndi sinxronlaşdır",
+  "syncOffline": "Oflayn",
+  "syncOnline": "Onlayn"
+}

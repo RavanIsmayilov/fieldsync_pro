@@ -1,0 +1,23 @@
+{
+  "@@locale": "en",
+  "appTitle": "FieldSync Pro",
+  "@appTitle": {"description": "The application name shown in the OS and app switcher"},
+  "navDashboard": "Dashboard",
+  "navWorkOrders": "Work Orders",
+  "navMap": "Map",
+  "navSync": "Sync",
+  "navProfile": "Profile",
+  "loginTitle": "FieldSync Pro",
+  "loginSubtitle": "Offline-first field service management",
+  "loginEmailLabel": "Work email",
+  "loginPasswordLabel": "Password",
+  "loginSignIn": "Sign in",
+  "loginDemoMode": "Continue in demo mode",
+  "commonCancel": "Cancel",
+  "commonRetry": "Try again",
+  "commonSave": "Save",
+  "commonClose": "Close",
+  "syncNow": "Sync now",
+  "syncOffline": "Offline",
+  "syncOnline": "Online"
+}
