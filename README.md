@@ -154,16 +154,6 @@ This project relies on code generation for Drift tables/DAOs, Freezed models, an
 dart run build_runner build --delete-conflicting-outputs
 ```
 
-## Screenshots
-
-_Add screenshots to `docs/screenshots/` and reference them here once available, for example:_
-
-```
-docs/screenshots/dashboard.png
-docs/screenshots/work-order-detail.png
-docs/screenshots/sync-center.png
-```
-
 ## Project structure conventions
 
 - Business logic lives in `domain` and `application` layers; widgets stay focused on presentation.
